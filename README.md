@@ -28,7 +28,7 @@
 | [2319-check-if-matrix-is-x-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/2319-check-if-matrix-is-x-matrix/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
-| [3701-compute-alternating-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/3701-compute-alternating-sum/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3701-compute-alternating-sum/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3876-construct-uniform-parity-array-ii/) | Medium |
 ## Hash Table
@@ -176,7 +176,7 @@
 | [0054-spiral-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0054-spiral-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0867-transpose-matrix/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
-| [3701-compute-alternating-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/3701-compute-alternating-sum/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3701-compute-alternating-sum/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
