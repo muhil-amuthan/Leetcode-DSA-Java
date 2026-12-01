@@ -14,6 +14,7 @@
 | [0169-majority-element](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0169-majority-element/) | Easy |
 | [0260-single-number-iii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
+| [0283-move-zeroes](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0414-third-maximum-number/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0540-single-element-in-a-sorted-array/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0766-toeplitz-matrix/) | Easy |
@@ -79,6 +80,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0088-merge-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0088-merge-sorted-array/) | Easy |
 | [0202-happy-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0202-happy-number/) | Easy |
+| [0283-move-zeroes](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0344-reverse-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0541-reverse-string-ii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
