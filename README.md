@@ -67,7 +67,7 @@
 | [0541-reverse-string-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0541-reverse-string-ii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
 | [0709-to-lower-case](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/0709-to-lower-case/) | Easy |
-| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/1108-defanging-an-ip-address/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
@@ -196,7 +196,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
