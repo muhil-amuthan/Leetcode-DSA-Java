@@ -12,6 +12,7 @@
 | [0136-single-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0137-single-number-ii/) | Medium |
 | [0169-majority-element](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0169-majority-element/) | Easy |
+| [0215-kth-largest-element-in-an-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0215-kth-largest-element-in-an-array/) | Medium |
 | [0260-single-number-iii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0283-move-zeroes/) | Easy |
@@ -133,6 +134,7 @@
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0169-majority-element/) | Easy |
+| [0215-kth-largest-element-in-an-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0215-kth-largest-element-in-an-array/) | Medium |
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0414-third-maximum-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -159,6 +161,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0169-majority-element/) | Easy |
+| [0215-kth-largest-element-in-an-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0215-kth-largest-element-in-an-array/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -250,4 +253,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0069-sqrtx/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0215-kth-largest-element-in-an-array/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0215-kth-largest-element-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
