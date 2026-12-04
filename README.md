@@ -74,6 +74,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/3884-first-matching-character-from-both-ends/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +89,7 @@
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
 | [1089-duplicate-zeros](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1089-duplicate-zeros/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
