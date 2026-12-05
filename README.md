@@ -1,4 +1,13 @@
 # Leetcode-DSA-Java
+
+> **In one minute:** A topic-organized collection of my LeetCode solutions implemented in Java, intended to show my problem-solving practice and progress across core data structures and algorithms.
+>
+> **Who this is for:** Students preparing for coding interviews and Java learners who want to compare problem-solving approaches.
+>
+> **Quick start:** Browse the topic index and open an individual problem folder to inspect its Java solution.
+>
+> **Explore:** Use the sections below to understand the project before opening the code or following the setup steps.
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
