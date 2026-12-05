@@ -201,7 +201,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0094-binary-tree-inorder-traversal/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Graphs/0094-binary-tree-inorder-traversal/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Monotonic Stack
@@ -267,13 +267,13 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0094-binary-tree-inorder-traversal/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Graphs/0094-binary-tree-inorder-traversal/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0094-binary-tree-inorder-traversal/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Graphs/0094-binary-tree-inorder-traversal/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0094-binary-tree-inorder-traversal/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Graphs/0094-binary-tree-inorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
