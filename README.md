@@ -199,7 +199,7 @@
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/LinkedList/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/LinkedList/0083-remove-duplicates-from-sorted-list/) | Easy |
-| [0237-delete-node-in-a-linked-list](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0237-delete-node-in-a-linked-list/) | Medium |
+| [0237-delete-node-in-a-linked-list](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/LinkedList/0237-delete-node-in-a-linked-list/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
