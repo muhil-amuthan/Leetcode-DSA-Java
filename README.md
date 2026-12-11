@@ -75,7 +75,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/0058-length-of-last-word/) | Easy |
 | [0344-reverse-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0344-reverse-string/) | Easy |
-| [0345-reverse-vowels-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0345-reverse-vowels-of-a-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0345-reverse-vowels-of-a-string/) | Easy |
 | [0383-ransom-note](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0383-ransom-note/) | Easy |
 | [0541-reverse-string-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0541-reverse-string-ii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
@@ -97,7 +97,7 @@
 | [0202-happy-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0344-reverse-string/) | Easy |
-| [0345-reverse-vowels-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0345-reverse-vowels-of-a-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0345-reverse-vowels-of-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0541-reverse-string-ii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
 | [1089-duplicate-zeros](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1089-duplicate-zeros/) | Easy |
