@@ -15,6 +15,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0048-rotate-image](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0059-spiral-matrix-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0088-merge-sorted-array/) | Easy |
@@ -106,6 +107,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0013-roman-to-integer/) | Easy |
+| [0048-rotate-image](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Math/0050-powx-n/) | Medium |
 | [0069-sqrtx](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Dynamic-Programming/0070-climbing-stairs/) | Easy |
@@ -183,6 +185,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0059-spiral-matrix-ii/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0766-toeplitz-matrix/) | Easy |
