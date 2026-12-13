@@ -83,6 +83,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/1108-defanging-an-ip-address/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/1624-largest-substring-between-two-equal-characters/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1844-replace-all-digits-with-characters/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
