@@ -36,6 +36,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1480-running-sum-of-1d-array/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/1672-richest-customer-wealth/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1748-sum-of-unique-elements/) | Easy |
@@ -297,4 +298,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Graphs/0094-binary-tree-inorder-traversal/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
