@@ -32,6 +32,7 @@
 | [0766-toeplitz-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0766-toeplitz-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0867-transpose-matrix/) | Easy |
 | [1089-duplicate-zeros](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1089-duplicate-zeros/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Stack/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -119,6 +120,7 @@
 | [0292-nim-game](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Math/0292-nim-game/) | Easy |
 | [0342-power-of-four](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0342-power-of-four/) | Easy |
 | [0836-rectangle-overlap](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Math/0836-rectangle-overlap/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2235-add-two-integers](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Math/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Math/2413-smallest-even-multiple/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
