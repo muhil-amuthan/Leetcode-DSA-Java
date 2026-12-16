@@ -1,5 +1,11 @@
 # Leetcode-DSA-Java
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Leetcode-DSA-Java)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 > **In one minute:** A topic-organized collection of my LeetCode solutions implemented in Java, intended to show my problem-solving practice and progress across core data structures and algorithms.
 >
 > **Who this is for:** Students preparing for coding interviews and Java learners who want to compare problem-solving approaches.
