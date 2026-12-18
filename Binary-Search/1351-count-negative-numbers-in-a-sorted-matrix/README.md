@@ -12,6 +12,7 @@
 <p><strong class="example">Example 2:</strong></p>
 
 <pre>
+	
 <strong>Input:</strong> grid = [[3,2],[1,0]]
 <strong>Output:</strong> 0
 </pre>
