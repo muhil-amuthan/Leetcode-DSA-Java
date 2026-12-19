@@ -47,6 +47,7 @@
 | [1672-richest-customer-wealth](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/1672-richest-customer-wealth/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1748-sum-of-unique-elements/) | Easy |
 | [1929-concatenation-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1929-concatenation-of-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/2319-check-if-matrix-is-x-matrix/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -93,6 +94,7 @@
 | [1108-defanging-an-ip-address](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/1108-defanging-an-ip-address/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
@@ -111,6 +113,7 @@
 | [0541-reverse-string-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0541-reverse-string-ii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
 | [1089-duplicate-zeros](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1089-duplicate-zeros/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
