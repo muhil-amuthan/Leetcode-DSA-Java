@@ -14,6 +14,39 @@
 >
 > **Explore:** Use the sections below to understand the project before opening the code or following the setup steps.
 
+
+## 📊 Progress Overview
+
+| Metric | Count |
+| --- | ---: |
+| **Total problems solved** | **70** |
+| Java solutions | 69 |
+| SQL solutions | 1 |
+| Topics / folders | 14 |
+
+### Problems by Repository Category
+
+| Category | Problems |
+| --- | ---: |
+| Arrays | 15 |
+| Binary Search | 4 |
+| Bit Manipulation | 5 |
+| Dynamic Programming | 2 |
+| Graphs | 1 |
+| HashMap | 5 |
+| Linked List | 3 |
+| Math | 9 |
+| Matrix | 8 |
+| MySQL | 1 |
+| Sorting | 1 |
+| Stack | 2 |
+| Strings | 5 |
+| Two Pointers | 9 |
+| **Total** | **70** |
+
+*Counts are based on distinct problem folders containing a numbered Java or SQL solution file. A problem may appear under multiple tags in the LeetCode Topics index below, but it is counted only once in the total.*
+
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
