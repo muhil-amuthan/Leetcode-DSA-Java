@@ -67,6 +67,7 @@
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0414-third-maximum-number/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0485-max-consecutive-ones/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0540-single-element-in-a-sorted-array/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0766-toeplitz-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0867-transpose-matrix/) | Easy |
