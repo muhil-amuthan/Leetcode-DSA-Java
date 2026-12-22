@@ -129,6 +129,7 @@
 | [1624-largest-substring-between-two-equal-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
@@ -249,6 +250,7 @@
 | [0059-spiral-matrix-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0059-spiral-matrix-ii/) | Medium |
 | [0867-transpose-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0867-transpose-matrix/) | Easy |
 | [1929-concatenation-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1929-concatenation-of-array/) | Easy |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/3701-compute-alternating-sum/) | Easy |
 ## Linked List
