@@ -69,7 +69,7 @@
 | [0414-third-maximum-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0414-third-maximum-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0485-max-consecutive-ones/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0540-single-element-in-a-sorted-array/) | Medium |
-| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0645-set-mismatch/) | Easy |
+| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0645-set-mismatch/) | Easy |
 | [0766-toeplitz-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0766-toeplitz-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Matrix/0867-transpose-matrix/) | Easy |
 | [1089-duplicate-zeros](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1089-duplicate-zeros/) | Easy |
@@ -98,7 +98,7 @@
 | [0202-happy-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
 | [0383-ransom-note](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0383-ransom-note/) | Easy |
-| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0645-set-mismatch/) | Easy |
+| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1748-sum-of-unique-elements/) | Easy |
@@ -189,7 +189,7 @@
 | [0260-single-number-iii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0342-power-of-four/) | Easy |
-| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0645-set-mismatch/) | Easy |
+| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0645-set-mismatch/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,7 +205,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Sorting/0215-kth-largest-element-in-an-array/) | Medium |
 | [0268-missing-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Binary-Search/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/0414-third-maximum-number/) | Easy |
-| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Java/0645-set-mismatch/) | Easy |
+| [0645-set-mismatch](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Bit-Manipulation/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
