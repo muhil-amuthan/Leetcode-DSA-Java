@@ -1,51 +1,43 @@
-# Leetcode-DSA-Java
+# LeetCode solutions in Java and SQL
 
-## 🔗 Project Links
+I use this repository to practise algorithms and data structures in Java, with a separate folder for SQL exercises. Each problem folder contains the submitted solution and, where available, the problem statement.
 
-- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
-- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Leetcode-DSA-Java)
-- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+[LeetCode profile](https://leetcode.com/u/Muhil-Amuthan-M/) · [Browse by topic](#leetcode-topics) · [Portfolio](https://muhil-dev.vercel.app/)
 
-> **In one minute:** A topic-organized collection of my LeetCode solutions implemented in Java, intended to show my problem-solving practice and progress across core data structures and algorithms.
->
-> **Who this is for:** Students preparing for coding interviews and Java learners who want to compare problem-solving approaches.
->
-> **Quick start:** Browse the topic index and open an individual problem folder to inspect its Java solution.
->
-> **Explore:** Use the sections below to understand the project before opening the code or following the setup steps.
+## Start with a problem
 
+| Practice goal | Problem |
+| --- | --- |
+| Find a pair of values | [Two Sum](Arrays/0001-two-sum/) |
+| Work with a sorted input | [Single Element in a Sorted Array](Binary-Search/0540-single-element-in-a-sorted-array/) |
+| Practise a recurrence | [Climbing Stairs](Dynamic-Programming/0070-climbing-stairs/) |
+| Trace a matrix traversal | [Spiral Matrix](Matrix/0054-spiral-matrix/) |
+| Write a database query | [Delete Duplicate Emails](MySQL/0196-delete-duplicate-emails/) |
 
-## 📊 Progress Overview
+Open a folder, read the prompt and try the problem before comparing solutions. Java submissions use LeetCode’s method signatures. To test one locally, supply a small driver and any helper types the judge provides, such as `ListNode` or `TreeNode`. Compile one problem at a time because many submissions reuse the class name `Solution`.
 
-| Metric | Count |
+## Repository index
+
+**73 solution files** across **14 categories** at this update, including 72 Java and 1 SQL. The table counts each file once. The topic index below can list the same problem under several tags.
+
+| Folder | Solutions |
 | --- | ---: |
-| **Total problems solved** | **70** |
-| Java solutions | 69 |
-| SQL solutions | 1 |
-| Topics / folders | 14 |
+| [Arrays](Arrays/) | 16 |
+| [Binary Search](Binary-Search/) | 4 |
+| [Bit Manipulation](Bit-Manipulation/) | 6 |
+| [Dynamic Programming](Dynamic-Programming/) | 2 |
+| [Graphs](Graphs/) | 1 |
+| [HashMap](HashMap/) | 5 |
+| [LinkedList](LinkedList/) | 3 |
+| [Math](Math/) | 9 |
+| [Matrix](Matrix/) | 8 |
+| [MySQL](MySQL/) | 1 |
+| [Sorting](Sorting/) | 1 |
+| [Stack](Stack/) | 2 |
+| [Strings](Strings/) | 6 |
+| [Two Pointers](Two-Pointers/) | 9 |
 
-### Problems by Repository Category
-
-| Category | Problems |
-| --- | ---: |
-| Arrays | 15 |
-| Binary Search | 4 |
-| Bit Manipulation | 5 |
-| Dynamic Programming | 2 |
-| Graphs | 1 |
-| HashMap | 5 |
-| Linked List | 3 |
-| Math | 9 |
-| Matrix | 8 |
-| MySQL | 1 |
-| Sorting | 1 |
-| Stack | 2 |
-| Strings | 5 |
-| Two Pointers | 9 |
-| **Total** | **70** |
-
-*Counts are based on distinct problem folders containing a numbered Java or SQL solution file. A problem may appear under multiple tags in the LeetCode Topics index below, but it is counted only once in the total.*
-
+The [organizer](.github/organize_leetcode.py) groups submissions into folders and updates problem links. The snapshot above counts files in this repository independently of the total on my LeetCode profile.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -102,7 +94,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1748-sum-of-unique-elements/) | Easy |
-| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
+| [3720 · Lexicographically Smallest Permutation Greater Than Target (prompt only)](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,7 +105,7 @@
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Dynamic-Programming/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/0680-valid-palindrome-ii/) | Easy |
-| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
+| [3720 · Lexicographically Smallest Permutation Greater Than Target (prompt only)](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,7 +125,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Strings/3498-reverse-degree-of-a-string/) | Easy |
-| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
+| [3720 · Lexicographically Smallest Permutation Greater Than Target (prompt only)](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Two-Pointers/3884-first-matching-character-from-both-ends/) | Easy |
 ## Two Pointers
@@ -214,7 +206,7 @@
 | [0383-ransom-note](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/HashMap/0383-ransom-note/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/1748-sum-of-unique-elements/) | Easy |
-| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
+| [3720 · Lexicographically Smallest Permutation Greater Than Target (prompt only)](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,7 +217,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/Arrays/2778-sum-of-squares-of-special-elements/) | Easy |
-| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/muhil-amuthan/Leetcode-DSA-Java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
+| [3720 · Lexicographically Smallest Permutation Greater Than Target (prompt only)](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
